@@ -1,5 +1,27 @@
 # Narayan e-Gurukul
 
+An educational platform designed for B.Tech, JEE,
+NEET and school students.
+
+## Project Type
+Collaborative Learning Project
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- Express.js
+- SQLite
+- Firebase Authentication
+
+## Team & Credits
+- Original project: Nishant
+- Project collaboration and learning: Sanidhya Jain
+
+## Project Status
+Learning and improvement in progress.
+
 India's free smart learning platform for B.Tech, JEE, NEET & school competitions.
 
 ---
